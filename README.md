@@ -17,6 +17,7 @@ The following are required for this code to be compiled and executed:
 - R: Also certain libraries are needed: stringr, ggplot2, gridExtra, egg, rpart, tibble, bitops and rattle.
 
 
+The development of this software was supported by the Australian Research Council under grant number IC200100009 for the ARC Training Centre in Optimisation Technologies, Integrated Methodologies and Applications (OPTIMA).
 
 [^1]: Krige DG (1951) "A statistical approach to some basic mine valuation problems on the witwatersrand". Journal of the Southern African Institute of Mining and Metallurgy 52(6):119–139.
 [^2]: Jones DR (2001) "A taxonomy of global optimization methods based on response surfaces". Journal of global optimization 21(4):345–383.
